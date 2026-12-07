@@ -1,0 +1,14 @@
+Hearts Clubs Diamonds Spades
+2 3 4 5 6 7 8 9 10 J Q K A
+K Clubs
+A Clubs
+K Hearts
+8 Hearts
+10 Diamonds
+K Diamonds
+10 Spades
+J Clubs
+Q Clubs
+10 Hearts
+Q Spades
+8 Spades
